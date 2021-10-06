@@ -1,6 +1,9 @@
 Welcome to the IT-115-Wiki-Group2 wiki!
-[[a new page]]
-[[New page 2]]
-[[Clare's page]]
-[[jeremys page]]
-[[sams page]]
+
+[Jeremy](jeremys-page.md)
+
+[Sam](sams-page.md)
+
+[Clare](Clare's-page.md)
+
+[Another](This-is-another-page.md)
