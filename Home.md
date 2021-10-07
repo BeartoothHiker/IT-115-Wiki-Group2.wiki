@@ -1,5 +1,6 @@
 ## Table of Contents
 * [Clare's Page](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Clare's-page)
+* [Sam's Page](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/sams-page)
 
 ## Welcome to the IT-115-Wiki-Group2 wiki!
 
