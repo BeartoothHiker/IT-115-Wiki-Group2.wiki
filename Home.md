@@ -38,7 +38,6 @@ GitHub has it's own link format, which is different from the WikiMedia link form
 * [Sam](sams-page.md)
 * [Clare](Clare's-page.md)
 * [Donnovin](Donnovin's-page.md)
-* [Nonexistant](Will-this-create-a-new-page.md)
 
 GitHub also supported the [WikiMedia Syntax](http://workingwithmediawiki.com/book/chapter4.html)
 
