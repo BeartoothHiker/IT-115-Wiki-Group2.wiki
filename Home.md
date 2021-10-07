@@ -1,3 +1,6 @@
+##Table of Contents
+Clare's page [https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Clare's-page]
+
 ## Welcome to the IT-115-Wiki-Group2 wiki!
 
 #### What am I?
