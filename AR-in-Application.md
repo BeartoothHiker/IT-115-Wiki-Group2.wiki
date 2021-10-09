@@ -3,9 +3,9 @@
 
 ***
 
-* Healthcare & Medical
-* Tourism & Travel
-* Urban Design & Planning, Construction
+* [Healthcare & Medical](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Application#i-healthcare--medical)
+* [Tourism & Travel](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Application#ii-tourism--travel)
+* [Urban Design & Planning, Construction](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Application/_edit#iii-urban-design-planning--construction)
 
 ***
 
