@@ -1,1 +1,1 @@
-# Welcome to sams page
+Welcome to sams page
