@@ -3,9 +3,9 @@
 
 ***
 
-* [Healthcare & Medical](AR-in-Application#i-healthcare--medical)
-* [Tourism & Travel](AR-in-Application#ii-tourism--travel)
-* [Urban Design & Planning, Construction](AR-in-Application#iii-urban-design-planning--construction)
+* [Healthcare & Medical](#i-healthcare--medical)
+* [Tourism & Travel](#ii-tourism--travel)
+* [Urban Design & Planning, Construction](#iii-urban-design-planning--construction)
 
 ***
 
