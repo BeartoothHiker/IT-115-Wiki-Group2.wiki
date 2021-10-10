@@ -33,7 +33,7 @@ C:\repos\IT-115-Wiki-Group2.wiki>git log
 GitHub has it's own link format, which is different from the WikiMedia link format.  
 
 * [Jeremy](jeremys-page.md)
-* [Sam](sams-page.md)
+* [Sam](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/sams-page)
 * [Clare](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs)
 * [Donnovin](Donnovin's-page.md)
 
