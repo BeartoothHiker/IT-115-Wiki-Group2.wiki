@@ -39,8 +39,6 @@ GitHub has it's own link format, which is different from the WikiMedia link form
 
 GitHub also supported the [WikiMedia Syntax](http://workingwithmediawiki.com/book/chapter4.html)
 
-In that syntax: [[This-is-another-page.md |Another]].
-
 Do they work together?  VSCode is not rendering the WikiMedia format, but perhaps GitHub will. This is just a test of VSCode/GitHub.
 
 What am I?
