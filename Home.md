@@ -34,7 +34,7 @@ GitHub has it's own link format, which is different from the WikiMedia link form
 
 * [Jeremy](jeremys-page.md)
 * [Sam](sams-page.md)
-* [Clare's Page](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs)
+* [Clare](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs)
 * [Donnovin](Donnovin's-page.md)
 
 GitHub also supported the [WikiMedia Syntax](http://workingwithmediawiki.com/book/chapter4.html)
