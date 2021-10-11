@@ -4,7 +4,7 @@ An NFT or non-fungible token is a certificate of authenticity for something that
 
 ## How do I purchase an NFT?
 
-NFTs are bought and sold in specialized marketplaces that are modeled similar to Ebay in which items are sold through bidding and in some cases a ‘Buy Now’ option where a token is sold at a fixed price. Most marketplaces require buyers to purchase using Ether (currency of the Ethereum blockchain). So in order to purchase, a buyer would need a crypto wallet. The wallet is an application that serves as a place to store and retrieve digital items. Common NFT marketplaces include Decentraland, OpenSea.io, [SuperRare](https://superrare.com/), Foundation.app, Rarible and Mintable. Each marketplace may sell a variety of tokens or specialize in a specific type of token. For example Decentraland specializes in digital real estate while SuperRare sells rare digital art.
+NFTs are bought and sold in specialized marketplaces that are modeled similar to Ebay in which items are sold through bidding and in some cases a ‘Buy Now’ option where a token is sold at a fixed price. Most marketplaces require buyers to purchase using Ether (currency of the Ethereum blockchain). So in order to purchase, a buyer would need a crypto wallet. The wallet is an application that serves as a place to store and retrieve digital items. Common NFT marketplaces include [Decentraland](https://decentraland.org/), OpenSea.io, [SuperRare](https://superrare.com/), Foundation.app, Rarible and Mintable. Each marketplace may sell a variety of tokens or specialize in a specific type of token. For example Decentraland specializes in digital real estate while SuperRare sells rare digital art.
 
 ## NFTs in Augmented reality
 
