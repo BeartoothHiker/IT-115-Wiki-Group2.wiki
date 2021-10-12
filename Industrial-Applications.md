@@ -1,3 +1,4 @@
+Author: Jeremy Robinson
 
 ## Shopping and Travel Experiences
 It can be useful for shopping
