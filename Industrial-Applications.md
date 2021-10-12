@@ -1,7 +1,3 @@
-Commercial Applications
-
-Author Contact: jeremy.robinson@seattlecolleges.edu
-
 ***
 
 * [Shopping and Travel Experiences](#shopping-and-travel-experiences) 
