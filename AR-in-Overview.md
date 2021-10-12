@@ -1,4 +1,4 @@
-Created by Donnovin Rogers
+Author: Donnovin Rogers
 ***
 #### *So what exactly **IS** Augmented Reality (AR)?*
 
