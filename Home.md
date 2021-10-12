@@ -3,13 +3,13 @@ This wiki takes a brief overview of Augmented Reality: what it is, how its being
 
 ### Table of Contents  
 
-I. [AR in Overview](wiki/AR-in-Overview)
+### I. [AR in Overview](wiki/AR-in-Overview)
 * What is Augmented Reality (AR)?
 * Healthcare & Medicine
-II. [Industrial Applications](wiki/Industrial-Applications)
+### II. [Industrial Applications](wiki/Industrial-Applications)
 * Flight & Navigation
-III. [SuperWorld](wiki/SuperWorld)
+### III. [SuperWorld](wiki/SuperWorld)
 * What is SuperWorld?
-IV. [NFTs](wiki/NFTs)
+### IV. [NFTs](wiki/NFTs)
 * What is an NFT?
 * NFTs in AR 
