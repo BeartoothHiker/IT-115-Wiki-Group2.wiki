@@ -13,7 +13,7 @@ NFTs are bought and sold in specialized marketplaces that are modeled similar to
 Augmented reality is a way in which we can interact with NFTs in the real world. This will create ways for digital creators to monetize their works and provide interactive immersive experiences. ["Virtual Niche - have you ever seen memes in the mirror?"](https://jingculturecommerce.com/ucca-lab-virtual-niche-nft-exhibition/) was the world’s first cryptoart exhibit held at the UCCA LAB in Beijing. Multiple creators and collectors displayed NFT art in an attempt to legitimize and bring exposure to cryptoart. Fashion brands are also exploring ways to interact with their digital NFTs by using AR glasses to create a visible overlay or AR videos in which you can wear a digital wardrobe across virtual platforms as in [DressX](https://dressx.com/) AR fashion camera app.
 
 ***
-#### References
+#### **References**
 * [Tong, Anna. “Can Ar Kickstart Demand for Fashion Nfts?” Vogue Business, 24 Aug. 2021](https://www.voguebusiness.com/technology/can-ar-kickstart-demand-for-fashion-nfts)
 * [Conti, Robyn. “What You Need to Know about Non-Fungible Tokens (Nfts).” Forbes, Forbes Magazine, 23 June 2021](https://www.forbes.com/advisor/investing/nft-non-fungible-token/)
 * [“What Is a Non-Fungible Token (NFT)?” Coinbase](https://www.coinbase.com/learn/crypto-basics/plp-what-is-nft?utm_source=google_search_nb&utm_medium=cpc&utm_campaign=14578273644&utm_content=125317688365&utm_term=what+are+nfts&utm_creative=544646171894&cb_device=c&cb_placement=&cb_country=us&cb_city=open&cb_language=en_us&gclid=Cj0KCQjw-4SLBhCVARIsACrhWLVVM262kTHu5u_RsN94ffOM-bz2dKDPQ9dNFpiHMH7uej0eVmNxDdwaAjTUEALw_wcB)
