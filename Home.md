@@ -1,4 +1,4 @@
-## Topic of wiki
+## Augmented Reality
 Brief summary of contents
 
 ## Table of Contents  
