@@ -28,7 +28,7 @@ The European Union's Single European Sky intitiave is cerifying AR based systems
 
 ***
 [Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) |
-[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/TOC) |
+[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Table-of-Contents) | 
 [AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) | 
 [SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld) | 
 [NFTs](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs)
