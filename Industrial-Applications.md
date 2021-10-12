@@ -41,4 +41,4 @@ Helicopter video
 ***
 
 [Home](wiki/home) | 
-[Table of Contents](wiki/home#table-of-contents)
+[Table of Contents](wiki/#table-of-contents)
