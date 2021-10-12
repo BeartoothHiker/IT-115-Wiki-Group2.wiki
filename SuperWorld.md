@@ -6,6 +6,7 @@ Author: Samuel Smolen
 >___“When you purchase a plot of virtual real estate in SuperWorld, you’ll not only own a one-of-a-kind digital asset, you’ll also become a stakeholder on our platform and share in revenue created on your virtual land from user activity, including: In-game purchases, transactions, advertising, eCommerce, digital commerce, and gaming.”___
 
 **Example of SuperWorld real estate**
+
 ![Example of SuperWorld real estate](https://miro.medium.com/max/1050/1*JMkhqmbEpM15Mh8MEAgh9w.png)
 > Lady Liberty on sale for 99 ETH ($260,854 on 6/23/2021)
 
@@ -21,8 +22,9 @@ Author: Samuel Smolen
 [Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
 [Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
 [AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) | 
+[SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld) |
+[NFTs](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs) |
 [Industrial Applications](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications) |
-[NFT's](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs) |
 
 
 
