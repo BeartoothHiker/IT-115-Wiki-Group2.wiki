@@ -1,16 +1,3 @@
-***
-
-* [Shopping and Travel Experiences](#shopping-and-travel-experiences) 
-* [Training](#training)  
-  * [Medical](#medical) 
-  * [Manufacturing](#manufacturing) 
-* [Aviation Applications](#aviation-applications) 
-  * [Increased Hazard Awareness](#increased-hazard-awareness) 
-  * [Repacement for Ground Based Landing Systems](replacement-for-ground-based-landing-systems) 
-  * [Enhanced Vision](#enhanced-vision) 
-
-***
-
 
 ## Shopping and Travel Experiences
 It can be useful for shopping
