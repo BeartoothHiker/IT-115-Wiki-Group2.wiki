@@ -40,5 +40,5 @@ Helicopter video
 
 ***
 
-[Home](wiki/home) | 
+[Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki#table-of-contents) | 
 [Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki#table-of-contents)
