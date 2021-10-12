@@ -5,6 +5,6 @@ Brief summary of contents
 
 1. [AR in Overview](wiki/AR-in-Overview)
 2. [Industrial Applications](wiki/Industrial-Applications)
-3. [Superworld](wiki/sams-page)
+3. [SuperWorld](wiki/SuperWorld)
 4. [NFT](wiki/NFTs)
 
