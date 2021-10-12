@@ -1,7 +1,7 @@
 Author: Jeremy Robinson
 
 ## Improved Situational Awareness
-Many industries are betting that Augmented Reality will boost productivity by providing relevant information to workers with less distraction. Augmented Reality "can integrate digital information into the ways in which workers perceive the real world, enabling them to seamlessly use that information to guide their choices and actions in real time, as they accomplish tasks." [[4]](#references) This access to timely, relevant information will not only increase productivity, but also safety especially in high-risk environments.
+Many industries are betting that Augmented Reality will boost productivity by providing relevant information to workers with less distraction. Augmented Reality "can integrate digital information into the ways in which workers perceive the real world, enabling them to seamlessly use that information to guide their choices and actions in real time, as they accomplish tasks." [[4]](#references) This access to timely, relevant information should increase efficiency in the workplace and improve safety in high-risk environments.
 
 
 ### Military
