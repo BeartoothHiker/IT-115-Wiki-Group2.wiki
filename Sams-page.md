@@ -20,7 +20,7 @@
 [Table of Contents]() | 
 [AR in Overview]() | 
 [NFT's]() |
-[Industrial Applications](wiki/Industrial-Applications))]() |
+
 
 
 
