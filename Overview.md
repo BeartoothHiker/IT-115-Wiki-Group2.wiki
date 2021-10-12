@@ -36,7 +36,7 @@ Numerous studies have already pointed to the enhanced benefits of using AR withi
 #### III. Urban Design, Planning & Construction
 
 ***
-#### **Citations:**
+#### **Citations**
 
 1. [The Franklin Institute, All About Augmented Reality, 2021](https://www.fi.edu/science-of-augmented-reality)
 2. [Computers & Education, Volume 62, March 2013, Pages 41-49](https://doi.org/10.1016/j.compedu.2012.10.024)
@@ -44,6 +44,6 @@ Numerous studies have already pointed to the enhanced benefits of using AR withi
 ***
 
 [Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
-[AR in Application](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Application) | 
-[ ] ( ) | 
-[ ] ( ) |
+[insert link text here]() | 
+[insert link text here]() | 
+[insert link text here]() |
