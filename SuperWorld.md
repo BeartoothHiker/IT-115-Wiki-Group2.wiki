@@ -13,9 +13,9 @@ Author: Samuel Smolen
 ***
 
 ### References
-1.) [SuperWorld: At The Nexus of NFTs, Virtual Real Estate & Augmented Reality](https://arvrjourney.com/superworld-at-the-nexus-of-nfts-virtual-real-estate-augmented-reality-d99a10913c9d)
+1. [SuperWorld: At The Nexus of NFTs, Virtual Real Estate & Augmented Reality](https://arvrjourney.com/superworld-at-the-nexus-of-nfts-virtual-real-estate-augmented-reality-d99a10913c9d)
 
-2.) [ SuperWorld-The World Is Yours](https://innovationsoftheworld.com/superworld/)
+2. [ SuperWorld-The World Is Yours](https://innovationsoftheworld.com/superworld/)
 
 ***
 
@@ -25,9 +25,3 @@ Author: Samuel Smolen
 [SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld) |
 [NFTs](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs) |
 [Industrial Applications](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications) |
-
-
-
-
-
-
