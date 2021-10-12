@@ -1,3 +1,7 @@
+***
+
+***
+
 #### *So what exactly **IS** Augmented Reality (AR)?*
 
 Augmented reality (AR) is a broad term used to describe developing technology that allows interactive experiences in a real-world environment, where objects in the real world are enhanced through some form of information overlay, such as a visualization or screen. As AR-ready smartphones and devices become even more accessible to consumers, more applications of AR technology is expected in this fast-growing industry.
@@ -20,9 +24,6 @@ Augmented reality environments show significant promise within the fields of hea
 Numerous studies have already pointed to the enhanced benefits of using AR within laboratory procedures, surgery, etc... // NEEDS EDITING & CITATIONS
 
 #### II. Tourism & Travel
-
-
-#### III. Urban Design, Planning & Construction
 
 ***
 #### **References**
