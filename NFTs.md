@@ -1,14 +1,14 @@
 Author: Clare Swensen
 
-## What is an NFT?
+### What is an NFT?
 
 An NFT or non-fungible token is a certificate of authenticity for something that is digital, such as a photo, music recording, video clip, digital real estate or even a tweet. An NFT is not the digital asset itself, but rather designates who owns the asset. These items are easily duplicated, but an NFT places a piece of code that is stored in a blockchain (most commonly [Ethereum](https://en.wikipedia.org/wiki/Ethereum)) to give public proof of ownership to one person. Non-fungible means that it is non-interchangeable. Each NFT is unique and has a designated value, unlike cryptocurrencies which are fungible in which one specific coin is interchangeable and valued the same as another coin of its type. For example, one Bitcoin is equal in value to any other Bitcoin. NFTs however are unique in their value and are worth whatever a buyer is willing to pay. 
 
-## How do I purchase an NFT?
+### How do I purchase an NFT?
 
 NFTs are bought and sold in specialized marketplaces that are modeled similar to Ebay in which items are sold through bidding and in some cases a ‘Buy Now’ option where a token is sold at a fixed price. Most marketplaces require buyers to purchase using Ether (currency of the Ethereum blockchain). So in order to purchase, a buyer would need a crypto wallet. The wallet is an application that serves as a place to store and retrieve digital items. Common NFT marketplaces include [Decentraland](https://decentraland.org/), OpenSea.io, [SuperRare](https://superrare.com/), Foundation.app, Rarible and Mintable. Each marketplace may sell a variety of tokens or specialize in a specific type of token. For example Decentraland specializes in digital real estate while SuperRare sells rare digital art.
 
-## NFTs in Augmented reality
+### NFTs in Augmented reality
 
 Augmented reality is a way in which we can interact with NFTs in the real world. This will create ways for digital creators to monetize their works and provide interactive immersive experiences. ["Virtual Niche - have you ever seen memes in the mirror?"](https://jingculturecommerce.com/ucca-lab-virtual-niche-nft-exhibition/) was the world’s first cryptoart exhibit held at the UCCA LAB in Beijing. Multiple creators and collectors displayed NFT art in an attempt to legitimize and bring exposure to cryptoart. Fashion brands are also exploring ways to interact with their digital NFTs by using AR glasses to create a visible overlay or AR videos in which you can wear a digital wardrobe across virtual platforms as in [DressX](https://dressx.com/) AR fashion camera app.
 
