@@ -6,6 +6,8 @@
 ![Example of SuperWorld real estate](https://miro.medium.com/max/1050/1*JMkhqmbEpM15Mh8MEAgh9w.png)
 Lady Liberty on sale for 99 ETH ($260,854 on 6/23/2021)
 
+***
+
 ### References
 * [SuperWorld: At The Nexus of NFTs, Virtual Real Estate & Augmented Reality](https://arvrjourney.com/superworld-at-the-nexus-of-nfts-virtual-real-estate-augmented-reality-d99a10913c9d)
 
