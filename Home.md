@@ -1,10 +1,10 @@
 ## Augmented Reality
 Brief summary of contents
 
-## Table of Contents  
+### Table of Contents  
 
-* [AR in Overview](wiki/Overview)
-* [Industrial Applications](wiki/Industrial-Applications)
-* [Superworld](wiki/sams-page)
-* [NFT](wiki/NFTs)
+1. [AR in Overview](wiki/Overview)
+2. [Industrial Applications](wiki/Industrial-Applications)
+3. [Superworld](wiki/sams-page)
+4. [NFT](wiki/NFTs)
 
