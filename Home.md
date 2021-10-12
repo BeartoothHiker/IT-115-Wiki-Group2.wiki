@@ -21,7 +21,7 @@ C:\repos\IT-115-Wiki-Group2.wiki>git log
 #### Lets start with some links
 GitHub has it's own link format, which is different from the WikiMedia link format.  
 
-* [Jeremy](wiki/Industrial-Applications.md)
+* [Industrial Applications](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications.md)
 * [Sam](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/sams-page)
 * [Clare](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs)
 * [Donnovin](Donnovin's-page.md)
