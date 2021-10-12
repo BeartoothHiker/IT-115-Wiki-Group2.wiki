@@ -1,5 +1,5 @@
 Author: Jeremy Robinson
-
+***
 Many industries are betting that augmented reality (AR) will boost productivity by providing relevant information to workers with less distration. [[2]](#references) Augmented Reality "can integrate digital information into the ways in which workers perceive the real world, enabling them to seamlessly use that information to guide their choices and actions in real time, as they accomplish tasks." [[1]](#references) AR can provide more realistic training scenarios, and be applied in complex tasks like equimpment assembly and repair. [[3]](#references)
 
 In high risk environments, AR can provide critical information while minimizing distractions which improves safety.
