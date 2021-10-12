@@ -17,7 +17,8 @@ Lady Liberty on sale for 99 ETH ($260,854 on 6/23/2021)
 
 [Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
 [Table of Contents]() | 
-[insert link text here]() | 
+[AR in Overview]() | 
+[NFT's]() |
 [insert link text here]() |
 
 
