@@ -18,10 +18,9 @@ Author: Samuel Smolen
 2. [ SuperWorld-The World Is Yours](https://innovationsoftheworld.com/superworld/)
 
 ***
-
-[Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
-[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/TOC) | 
-[AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) | 
+[Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) |
+[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/TOC) |
+[AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) |
 [SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld) |
 [NFTs](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs) |
 [Industrial Applications](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications)
