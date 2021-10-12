@@ -11,15 +11,16 @@
 
 #### *So what exactly **IS** Augmented Reality (AR)?*
 
-Augmented reality (AR) is a broad term used to describe developing technology that allows interactive experiences in a real-world environment, where objects in the real world are enhanced through some form of information overlay, such as a visualization or screen. As AR-ready smartphones and devices become even more accessible to consumers, more applications of AR technology is expected in this fast-growing industry. 
+Augmented reality (AR) is a broad term used to describe developing technology that allows interactive experiences in a real-world environment, where objects in the real world are enhanced through some form of information overlay, such as a visualization or screen. As AR-ready smartphones and devices become even more accessible to consumers, more applications of AR technology is expected in this fast-growing industry.
 
-The Franklin Institute helpfully describes AR in terms of its two defining qualities: ***marker-based***, and ***markerless***.
+The Franklin Institute helpfully describes developing AR trends in terms of two of their defining qualities: ***marker-based***, and ***markerless***.
 
 * ***Marker-based***: uses image recognition to identify objects that have been preprogrammed into your AR device or app. Fiducial markers (something placed in the field of view for use as a point of reference) help the AR device determine the position and orientation (called pose) of its camera.  [[1]](#citations)
 
 * ***Markerless***: can be a bit trickier. Not having markers means that nothing has been preprogrammed into your device—it has to recognize items on the fly. The recognition algorithm in your device looks for patterns, colors, or other features that might tip it off.  [[1]](#citations)
 
 AR can also be largely defined as a system that incorporates three basic features: a combination of real and virtual worlds, real-time interaction, and accurate 3D registration of virtual and real objects. [[2]](#citations)
+
 
 #### I. Healthcare & Medical
 
