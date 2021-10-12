@@ -12,4 +12,5 @@ This wiki takes a brief overview of Augmented Reality: what it is, how its being
 * What is SuperWorld?
 #### IV. [NFTs](wiki/NFTs)
 * What is an NFT?
+* Purchasing NFTs
 * NFTs in AR 
