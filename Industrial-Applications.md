@@ -11,7 +11,8 @@ In aviation, AR can combine multiple data sources into one coherent view which r
 Airbus is testing systems that use multiple cameras and computers to analyze terrain and obstacles to provide helicopeter pilots information, and references, to safely avoid the obstacles and to land in low visibilty conditions. [[5]](#references) 
 
 ### Replacement for Ground Based Landing Systems
-The European Union's Single European Sky intitiave is cerifying AR based systems that allow for landing in poor visibility at more airports.[[6]](#references) Large commercial airports often use ground-based lighting systems to help pilots idetify the runway in low visibility.  These systems are large and require real estate to install.  The Augmented Approaches to Land project removes these barriers.
+The European Union's Single European Sky intitiave is cerifying AR based systems that allow for landing in poor visibility at more airports.[[6]](#references) Large commercial airports often use ground-based lighting systems to help pilots identify the runway in low visibility.  These systems are large and require real estate to install.  The Augmented Approaches to Land project removes these barriers and makes more airports available in low ceiling/visibility events. These system can reduce flight delays and cancellations while improving safety for flight crews and passengers.
+
 ***
 #### **References**
 
@@ -26,8 +27,8 @@ The European Union's Single European Sky intitiave is cerifying AR based systems
 9. [SESAR, AR For Tower Controllers](https://www.sesarju.eu/sesar-solutions/virtualaugmented-reality-applications-tower-0)
 
 ***
-[Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki#table-of-contents) |
-[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki#table-of-contents) |
-[AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications/AR-in-Overview) | 
+[Home](wiki/Home) |
+[Table of Contents](wiki/TOC) |
+[AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) | 
 [SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld) | 
 [NFTs](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs)
