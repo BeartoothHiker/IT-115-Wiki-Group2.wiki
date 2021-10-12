@@ -15,7 +15,7 @@ The European Union's Single European Sky intitiave is cerifying AR based systems
 ***
 #### **References**
 
-1. [More real than reality: Transforming work through augmented reality] https://www2.deloitte.com/us/en/insights/deloitte-review/issue-21/augmented-reality-at-workplace.html
+1. [More real than reality: Transforming work through augmented reality](https://www2.deloitte.com/us/en/insights/deloitte-review/issue-21/augmented-reality-at-workplace.html)
 2. [Forbes, 10 Intriguing Uses Of AR Technology In Industry, 2020](https://www.forbes.com/sites/forbestechcouncil/2020/07/14/10-intriguing-uses-of-ar-technology-in-industry/)
 3. [Medical Futurist, 2019](https://medicalfuturist.com/augmented-reality-in-healthcare-will-be-revolutionary/)
 4. [Fast Company, Honeywell’s Augmented-Reality Display (Almost) Gives Pilots X-Ray Specs, 2012](https://www.fastcompany.com/1663491/honeywells-augmented-reality-display-almost-gives-pilots-x-ray-spec)
