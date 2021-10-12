@@ -44,6 +44,6 @@ Numerous studies have already pointed to the enhanced benefits of using AR withi
 ***
 
 [Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
-[insert link text here]() | 
+[Table of Contents]() | 
 [insert link text here]() | 
 [insert link text here]() |
