@@ -7,7 +7,7 @@ This wiki takes a brief overview of Augmented Reality (AR): what it is, how its 
 * What is Augmented Reality (AR)?
 * Healthcare & Medicine
 #### II. [Industrial Applications](wiki/Industrial-Applications)
-* Flight & Navigation
+* Flight & Aviation
 #### III. [NFTs](wiki/NFTs)
 * What is an NFT?
 * Purchasing NFTs
