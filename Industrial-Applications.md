@@ -1,14 +1,8 @@
 Author: Jeremy Robinson
 
-## Shopping and Travel Experiences
-It can be useful for shopping
+## Improved Situational Awareness
+Many industries are betting that Augmented Reality will boost productivity by providing relevant information to workers with less distraction. Augmented Reality "can integrate digital information into the ways in which workers perceive the real world, enabling them to seamlessly use that information to guide their choices and actions in real time, as they accomplish tasks." [3]
 
-## Training
-Or training for various things
-
-### Medical
-
-### Manufacturing
 
 ### Military
 https://news.microsoft.com/transform/u-s-army-to-use-hololens-technology-in-high-tech-headsets-for-soldiers/
