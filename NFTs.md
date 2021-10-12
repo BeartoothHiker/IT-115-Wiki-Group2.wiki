@@ -1,3 +1,5 @@
+Author: Clare Swensen
+
 ## What is an NFT?
 
 An NFT or non-fungible token is a certificate of authenticity for something that is digital, such as a photo, music recording, video clip, digital real estate or even a tweet. An NFT is not the digital asset itself, but rather designates who owns the asset. These items are easily duplicated, but an NFT places a piece of code that is stored in a blockchain (most commonly [Ethereum](https://en.wikipedia.org/wiki/Ethereum)) to give public proof of ownership to one person. Non-fungible means that it is non-interchangeable. Each NFT is unique and has a designated value, unlike cryptocurrencies which are fungible in which one specific coin is interchangeable and valued the same as another coin of its type. For example, one Bitcoin is equal in value to any other Bitcoin. NFTs however are unique in their value and are worth whatever a buyer is willing to pay. 
