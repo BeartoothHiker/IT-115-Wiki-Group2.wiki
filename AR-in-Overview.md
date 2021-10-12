@@ -32,10 +32,17 @@ Tools such as near-infrared vein locators have already shown practical applicati
 5. [Vein Imaging: A New Method of Near Infrared Imaging, et al; Dermatological Surgery, Vol 32, Issue 08, Aug 2006](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1524-4725.2006.32226.x)
 6. [Augmented reality in neurosurgery; Archives of Medical Science, Vol 14, Mar 2014](https://www.archivesofmedicalscience.com/Augmented-reality-in-neurosurgery,61418,0,2.html)
 
+<<<<<<< HEAD
 ***
 [Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) |
 [Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/TOC) |
 [AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) |
 [SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld) |
+=======
+[Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
+[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Table-of-Contents) | 
+[AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) | 
+[Industrial Applications](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications) |
+>>>>>>> 9d62f4420484dd0ccc95b0d9ff9753558ff8e773
 [NFTs](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs) |
-[Industrial Applications](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications)
+[SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld)

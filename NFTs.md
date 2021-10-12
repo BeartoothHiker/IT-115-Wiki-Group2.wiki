@@ -19,9 +19,16 @@ Augmented reality is a way in which we can interact with NFTs in the real world.
 3. [“What Is a Non-Fungible Token (NFT)?” Coinbase](https://www.coinbase.com/learn/crypto-basics/plp-what-is-nft?utm_source=google_search_nb&utm_medium=cpc&utm_campaign=14578273644&utm_content=125317688365&utm_term=what+are+nfts&utm_creative=544646171894&cb_device=c&cb_placement=&cb_country=us&cb_city=open&cb_language=en_us&gclid=Cj0KCQjw-4SLBhCVARIsACrhWLVVM262kTHu5u_RsN94ffOM-bz2dKDPQ9dNFpiHMH7uej0eVmNxDdwaAjTUEALw_wcB)
 
 ***
+<<<<<<< HEAD
 [Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) |
 [Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/TOC) |
 [AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) |
 [SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld) |
+=======
+[Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
+[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Table-of-Contents) | 
+[AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) | 
+[Industrial Applications](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications) |
+>>>>>>> 9d62f4420484dd0ccc95b0d9ff9753558ff8e773
 [NFTs](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs) |
-[Industrial Applications](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications)
+[SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld)
