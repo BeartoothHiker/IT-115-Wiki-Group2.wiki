@@ -1,4 +1,3 @@
-## AR in Overview
 ### *Examining current industry applications, prototypes, and future growth opportunities*
 
 ***
