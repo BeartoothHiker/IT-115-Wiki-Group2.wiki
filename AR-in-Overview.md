@@ -27,7 +27,7 @@ Tools such as near-infrared vein locators have already shown practical applicati
 
 1. [Computers & Education, Volume 62, Pages 41-49,  March 2013](https://doi.org/10.1016/j.compedu.2012.10.024)
 2. [The Franklin Institute, All About Augmented Reality, 2021](https://www.fi.edu/science-of-augmented-reality)
-3. [The Use of Virtual Fixtures as Perceptual Overlays to Enhance Operator Performance in Remote Environments, Rosenberg, 1992](https://apps.dtic.mil/docs/citations/ADA292450)
+3. [Use of Virtual Fixtures as Perceptual Overlays to Enhance Operator Performance in Remote Environments, Rosenberg, 1992](https://apps.dtic.mil/docs/citations/ADA292450)
 4. [Augmented Reality In Healthcare Will Be Revolutionary: 9 Examples; Medical Futurist, 2019](https://medicalfuturist.com/augmented-reality-in-healthcare-will-be-revolutionary/)
 5. [Vein Imaging: A New Method of Near Infrared Imaging, et al; Dermatological Surgery, Vol 32, Issue 08, Aug 2006](https://onlinelibrary.wiley.com/doi/abs/10.1111/j.1524-4725.2006.32226.x)
 6. [Augmented reality in neurosurgery; Archives of Medical Science, Vol 14, Mar 2014](https://www.archivesofmedicalscience.com/Augmented-reality-in-neurosurgery,61418,0,2.html)
