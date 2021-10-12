@@ -19,8 +19,7 @@ The Franklin Institute helpfully describes AR in terms of its two defining quali
 
 * ***Markerless***: can be a bit trickier. Not having markers means that nothing has been preprogrammed into your device—it has to recognize items on the fly. The recognition algorithm in your device looks for patterns, colors, or other features that might tip it off.  [[1]](#citations)
 
-
-AR can also be defined as a system that incorporates three basic features: a combination of real and virtual worlds, real-time interaction, and accurate 3D registration of virtual and real objects. 
+AR can also be largely defined as a system that incorporates three basic features: a combination of real and virtual worlds, real-time interaction, and accurate 3D registration of virtual and real objects. [[2]](#citations)
 
 #### I. Healthcare & Medical
 
@@ -39,6 +38,7 @@ Numerous studies have already pointed to the enhanced benefits of using AR withi
 #### **Citations:**
 
 1. [The Franklin Institute, All About Augmented Reality, 2021](https://www.fi.edu/science-of-augmented-reality)
+2. [Computers & Education, Volume 62, March 2013, Pages 41-49](https://doi.org/10.1016/j.compedu.2012.10.024)
 
 ***
 
