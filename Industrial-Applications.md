@@ -30,5 +30,9 @@ Helicopter video
 2. [Computers & Education, Volume 62, March 2013, Pages 41-49](https://doi.org/10.1016/j.compedu.2012.10.024)
 3. [Medical Futurist, 2019](https://medicalfuturist.com/augmented-reality-in-healthcare-will-be-revolutionary/)
 ***
-[Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki#table-of-contents) | 
-[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki#table-of-contents)
+[Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
+[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
+[AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) | 
+[SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld) |
+[NFTs](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs) |
+[Industrial Applications](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications) |
