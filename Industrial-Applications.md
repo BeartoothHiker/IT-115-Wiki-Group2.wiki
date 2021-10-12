@@ -1,5 +1,5 @@
 Author: Jeremy Robinson
-***
+
 Many industries are betting that augmented reality (AR) will boost productivity by providing relevant information to workers with less distration. [[2]](#references) Augmented Reality "can integrate digital information into the ways in which workers perceive the real world, enabling them to seamlessly use that information to guide their choices and actions in real time, as they accomplish tasks." [[1]](#references) AR can provide more realistic training scenarios, and be applied in complex tasks like equimpment assembly and repair. [[3]](#references)
 
 In high risk environments, AR can provide critical information while minimizing distractions which improves safety.
@@ -26,5 +26,8 @@ The European Union's Single European Sky intitiave is cerifying AR based systems
 9. [SESAR, AR For Tower Controllers](https://www.sesarju.eu/sesar-solutions/virtualaugmented-reality-applications-tower-0)
 
 ***
-[Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki#table-of-contents) | 
-[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki#table-of-contents)
+[Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki#table-of-contents) |
+[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki#table-of-contents) |
+[AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications/AR-in-Overview) | 
+[SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld) | 
+[NFTs](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs)
