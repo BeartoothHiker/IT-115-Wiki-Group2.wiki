@@ -34,8 +34,8 @@ Tools such as near-infrared vein locators have already shown practical applicati
 ***
 
 [Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
-[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki#table-of-contents) | 
-[AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications/AR-in-Overview) | 
+[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/TOC) | 
+[AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) | 
 [SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld) |
 [NFTs](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs) |
 [Industrial Applications](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications)
