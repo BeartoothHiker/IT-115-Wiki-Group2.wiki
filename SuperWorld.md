@@ -18,7 +18,7 @@
 
 [Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
 [Table of Contents]() | 
-[[AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview)] | 
+[AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) | 
 [NFT's]() |
 [insert link text here]() |
 
