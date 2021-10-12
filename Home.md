@@ -20,7 +20,7 @@ This wiki takes a brief overview of Augmented Reality (AR): what it is, how its 
 ***
 
 [Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
-[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki*table-of-contents) | 
+[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki#table-of-contents) | 
 [AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications/AR-in-Overview) | 
 [SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld) |
 [NFTs](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs) |
