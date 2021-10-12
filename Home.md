@@ -24,4 +24,4 @@ GitHub has its own link format, which is different from the WikiMedia link forma
 * [Industrial Applications](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications)
 * [Sam](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/sams-page)
 * [Clare](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs)
-* [Donnovin](Donnovin's-page.md)
+* [Donnovin](./Overview)
