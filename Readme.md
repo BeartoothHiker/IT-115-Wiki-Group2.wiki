@@ -29,10 +29,10 @@ Cheers!
 - [x] Create ReadMe
 - [x] Create HomePage Content, and rename Home Page MD
 - [ ] Provide TOC
-- [ ] Create Topic Pages
-- [ ] Update TOC entries on Home Page to point to Content
-- [ ] Verify/fix any references/citiations each home page
-- [ ] Verify each topic page has name or email for creater/owner
+- [x] Create Topic Pages
+- [x] Update TOC entries on Home Page to point to Content
+- [x] Verify/fix any references/citiations each home page
+- [x] Verify each topic page has name or email for creater/owner
 - [ ] Verify each topic page has link back to Home/TOC page
 - [ ] Deterime proper "License" agreement info in ReadMe.md
 - [ ] Edit topic pages
