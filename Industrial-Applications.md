@@ -27,8 +27,8 @@ The European Union's Single European Sky intitiave is cerifying AR based systems
 9. [SESAR, AR For Tower Controllers](https://www.sesarju.eu/sesar-solutions/virtualaugmented-reality-applications-tower-0)
 
 ***
-[Home](wiki/Home) |
-[Table of Contents](wiki/TOC) |
+[Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) |
+[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/TOC) |
 [AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) | 
 [SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld) | 
 [NFTs](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs)
