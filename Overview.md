@@ -26,7 +26,7 @@ AR can also be largely defined as a system that incorporates three basic feature
 
 Augmented reality environments show significant promise within the fields of healthcare, and are already delivering enhanced and improved tools and features for medical professionals across the globe.
 
-> There are two respects in which AR is unique: users do not lose touch with reality and it puts information into eyesight as fast as possible. These distinctive features enable AR to become a driving force in the future of medicine. [Medical Futurist, 2019](https://medicalfuturist.com/augmented-reality-in-healthcare-will-be-revolutionary/)
+> There are two respects in which AR is unique: users do not lose touch with reality and it puts information into eyesight as fast as possible. These distinctive features enable AR to become a driving force in the future of medicine. [[3]](#citations)
 
 Numerous studies have already pointed to the enhanced benefits of using AR within laboratory procedures, surgery, etc... // NEEDS EDITING & CITATIONS
 
@@ -40,7 +40,7 @@ Numerous studies have already pointed to the enhanced benefits of using AR withi
 
 1. [The Franklin Institute, All About Augmented Reality, 2021](https://www.fi.edu/science-of-augmented-reality)
 2. [Computers & Education, Volume 62, March 2013, Pages 41-49](https://doi.org/10.1016/j.compedu.2012.10.024)
-
+3. [Medical Futurist, 2019](https://medicalfuturist.com/augmented-reality-in-healthcare-will-be-revolutionary/)
 ***
 
 [Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
