@@ -15,11 +15,11 @@ Augmented reality (AR) is a broad term used to describe developing technology th
 
 The Franklin Institute helpfully describes developing AR trends in terms of two of their defining qualities: ***marker-based***, and ***markerless***.
 
-* ***Marker-based***: uses image recognition to identify objects that have been preprogrammed into your AR device or app. Fiducial markers (something placed in the field of view for use as a point of reference) help the AR device determine the position and orientation (called pose) of its camera.  [[1]](#citations)
+* ***Marker-based***: uses image recognition to identify objects that have been preprogrammed into your AR device or app. Fiducial markers (something placed in the field of view for use as a point of reference) help the AR device determine the position and orientation (called pose) of its camera.  [[1]](#references)
 
-* ***Markerless***: can be a bit trickier. Not having markers means that nothing has been preprogrammed into your device—it has to recognize items on the fly. The recognition algorithm in your device looks for patterns, colors, or other features that might tip it off.  [[1]](#citations)
+* ***Markerless***: can be a bit trickier. Not having markers means that nothing has been preprogrammed into your device—it has to recognize items on the fly. The recognition algorithm in your device looks for patterns, colors, or other features that might tip it off.  [[1]](#references)
 
-AR can also be largely defined as a system that incorporates three basic features: a combination of real and virtual worlds, real-time interaction, and accurate 3D registration of virtual and real objects. [[2]](#citations)
+AR can also be largely defined as a system that incorporates three basic features: a combination of real and virtual worlds, real-time interaction, and accurate 3D registration of virtual and real objects. [[2]](#references)
 
 
 #### I. Healthcare & Medical
@@ -36,7 +36,7 @@ Numerous studies have already pointed to the enhanced benefits of using AR withi
 #### III. Urban Design, Planning & Construction
 
 ***
-#### **Citations**
+#### **References**
 
 1. [The Franklin Institute, All About Augmented Reality, 2021](https://www.fi.edu/science-of-augmented-reality)
 2. [Computers & Education, Volume 62, March 2013, Pages 41-49](https://doi.org/10.1016/j.compedu.2012.10.024)
