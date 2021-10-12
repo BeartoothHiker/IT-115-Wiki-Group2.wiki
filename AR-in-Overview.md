@@ -14,7 +14,7 @@ The Franklin Institute helpfully describes developing AR trends in terms of two 
 
 While many of the burgeoning uses of AR applications are based around smartphone and personal device usage, a number of industries have been innovating and adopting AR environments for specialized use within their industries. Companies such as [SuperWorld](wiki/SuperWorld) are making innovations in real estate and urban design imaging; musicians and artists are testing new creative markets powered by [NFTs](wiki/NFTs); various military and navigation tools have been finding their own [Industrial Applications](wiki/Industrial-Applications); and promising fronts within healthcare are changing the way doctor and patient experience medicine.
 
-#### **Healthcare & Medical**
+#### **Healthcare & Medicine**
 
 Augmented reality environments show significant promise within the fields of healthcare, and are already delivering enhanced and improved tools and features for medical professionals across the globe. The earliest inceptions of AR environments had improved surgery visualization and access as one of their goals [[3]](#references), and surgery remains an active branch of AR innovation.
 
