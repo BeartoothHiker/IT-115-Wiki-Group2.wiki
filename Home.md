@@ -15,46 +15,13 @@ Editing via the website updates the repository automatically.  Here is a `git lo
 C:\repos\IT-115-Wiki-Group2.wiki>git log
 * abeda45 Change link syntax from "MediaWiki" format to GitHub's Markdown syntax (2021-10-05) <Jeremy Robinson>
 * 45c1ada Created jeremys page (markdown) (2021-10-05) <Jeremy R>
-* 26bf5de Created Clare's page (markdown) (2021-10-05) <Clare>
-* 6ca032a Updated Home (markdown) (2021-10-05) <Clare>
-* 9eda1ce Updated sams page (markdown) (2021-10-05) <Sam-Smolen>
-* 8003258 Updated This is the second page (markdown) (2021-10-05) <T D Rogers>
-* 6abe89c Created sams page (markdown) (2021-10-05) <Sam-Smolen>
-* 61c2735 Updated Home (markdown) (2021-10-05) <Sam-Smolen>
-* 781c5fa Updated Home (markdown) (2021-10-05) <Jeremy R>
-* 14a2140 Created This is the second page (markdown) (2021-10-05) <T D Rogers>
-* 93718b7 Updated Home (markdown) (2021-10-05) <Jeremy R>
-* b27cf8e Updated Home (markdown) (2021-10-05) <Jeremy R>
-* 82d3055 Initial Home page (2021-10-05) <Jeremy R>
-* 17c28f1 Initial Home page (2021-10-05) <Jeremy R>
+
 ```
 
 #### Lets start with some links
 GitHub has it's own link format, which is different from the WikiMedia link format.  
 
-* [Jeremy](jeremys-page.md)
+* [Jeremy](/industrial-applications.md)
 * [Sam](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/sams-page)
 * [Clare](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/NFTs)
 * [Donnovin](Donnovin's-page.md)
-
-GitHub also supported the [WikiMedia Syntax](http://workingwithmediawiki.com/book/chapter4.html)
-
-Do they work together?  VSCode is not rendering the WikiMedia format, but perhaps GitHub will. This is just a test of VSCode/GitHub.
-
-What am I?
-
-##### Physically
-* I guess your eyes detect photons of varying wavelengths emitting from some sort of display and exciting your retina.
- *Why does this this on the same line?*
- **No *really*, why?**
- (Did you see what I did there?)
-
- * I guess I an extra new-line is required to separate one region of formatting. 
-
-##### Spiritually
-
-
-### What am I?  What is my nature?
-## Louder? ##
-# Ok, really loudly
-I guess it is bad form to use H1 format anywhere but top of page.
