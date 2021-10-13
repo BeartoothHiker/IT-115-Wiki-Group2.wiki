@@ -12,12 +12,3 @@
 * NFTs in AR
 #### IV. [SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld)
 * What is SuperWorld?
-
-***
-
-[Home](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki) | 
-[Table of Contents](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Table-of-Contents) | 
-[AR in Overview](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/AR-in-Overview) | 
-[Industrial Applications](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications) |
-[NFTs](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/Industrial-Applications) |
-[SuperWorld](https://github.com/BeartoothHiker/IT-115-Wiki-Group2/wiki/SuperWorld)
