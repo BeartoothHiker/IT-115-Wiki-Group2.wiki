@@ -13,8 +13,11 @@ Airbus is testing systems that use multiple cameras and computers to analyze ter
 ### Replacement for Ground Based Landing Systems
 The European Union's Single European Sky intitiave is cerifying AR based systems that allow for landing in poor visibility at more airports.[[6]](#references) Large commercial airports often use ground-based lighting systems to help pilots identify the runway in low visibility.  These systems are large and require real estate to install.  The Augmented Approaches to Land project removes these barriers and makes more airports available in low ceiling/visibility events. These system can reduce flight delays and cancellations while improving safety for flight crews and passengers.
 
-![Augmented Approach to Land](https://www.youtube.com/watch?v=nR7Qsi42Jes/0.jpg)
-![Help me](https://i.ytimg.com/vi/nQsk_z9-ipU/mqdefault.jpg)
+![Augmented Approach to Land](https://www.youtube.com/watch?v=nR7Qsi42Jes)
+
+![Test thumb1](https://i.ytimg.com/vi/nQsk_z9-ipU/mqdefault.jpg)
+
+![Test thumb2](http://i3.ytimg.com/vi/nR7Qsi42Jes/hqdefault.jpg)
 
 ***
 #### **References**
