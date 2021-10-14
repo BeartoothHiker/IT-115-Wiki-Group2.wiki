@@ -12,7 +12,11 @@ In aviation, AR can combine multiple data sources into one coherent view which r
 Airbus is testing systems that use multiple cameras and computers to analyze terrain and obstacles to provide helicopter pilots information, and references, to safely avoid the obstacles and to land in low visibility conditions. [[5]](#references) 
 
 ### Replacement for Ground Based Landing Systems
-The European Union's Single European Sky initiative is certifying AR based systems that allow for landing in poor visibility at more airports.[[6]](#references) Large commercial airports often use ground-based lighting systems to help pilots identify the runway in low visibility.  These systems are large and require real estate to install.  The Augmented Approaches to Land project removes these barriers and makes more airports available in low ceiling/visibility events. These systems can reduce flight delays and cancellations while improving safety for flight crews and passengers.
+The European Union's Single European Sky initiative is certifying AR based systems that allow for landing in poor visibility at more airports.[[6]](#references) 
+
+[![EFVS](https://raw.githubusercontent.com/wiki/BeartoothHiker/IT-115-Wiki-Group2/img/AAL2-mqdefault.jpg)](https://www.youtube.com/watch?v=nR7Qsi42Jes "Enhanced Flight Vision System - Click to Watch!")
+
+Large commercial airports often use ground-based lighting systems to help pilots identify the runway in low visibility.  These systems are large and require real estate to install.  The Augmented Approaches to Land project removes these barriers and makes more airports available in low ceiling/visibility events. These systems can reduce flight delays and cancellations while improving safety for flight crews and passengers.
 
 ***
 #### **References**
