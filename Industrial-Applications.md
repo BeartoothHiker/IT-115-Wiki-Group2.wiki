@@ -11,6 +11,8 @@ In aviation, AR can combine multiple data sources into one coherent view which r
 
 ![xxx](https://raw.githubusercontent.com/wiki/BeartoothHiker/IT-115-Wiki-Group2/img/AAL2-mqdefault.jpg)
 
+[![Title](https://raw.githubusercontent.com/wiki/BeartoothHiker/IT-115-Wiki-Group2/img/AAL2-mqdefault.jpg)](https://www.youtube.com/watch?v=nR7Qsi42Jes "Little red riding hood - Click to Watch!")
+
 
 Airbus is testing systems that use multiple cameras and computers to analyze terrain and obstacles to provide helicopter pilots information, and references, to safely avoid the obstacles and to land in low visibility conditions. [[5]](#references) 
 
