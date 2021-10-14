@@ -7,9 +7,10 @@ In high risk environments, AR can provide critical information while minimizing 
 ## Aviation Applications
 ### Increased Hazard Awareness
 In aviation, AR can combine multiple data sources into one coherent view which reduces pilot distraction and workload and improves situational awareness. Some systems are integrating infrared cameras that allows pilots to see through fog and land safely in poor weather. [[4]](#references)
-![Augmented Approach To Land](https://www.sesarju.eu/sites/default/files/img/news/AAL2%20skeyes%20antwerpen.jpg)
+![Augmented Approach to Land](https://www.sesarju.eu/sites/default/files/img/news/AAL2%20skeyes%20antwerpen.jpg)
 
 Airbus is testing systems that use multiple cameras and computers to analyze terrain and obstacles to provide helicopter pilots information, and references, to safely avoid the obstacles and to land in low visibility conditions. [[5]](#references) 
+![AR Attitude Reference](https://raw.githubusercontent.com/wiki/BeartoothHiker/IT-115-Wiki-Group2/img/Airbus-AR-2.jpg) ![AR Attitude Reference](https://raw.githubusercontent.com/wiki/BeartoothHiker/IT-115-Wiki-Group2/img/Airbus-AR-3.jpg)
 
 ### Replacement for Ground Based Landing Systems
 The European Union's Single European Sky initiative is certifying AR based systems that allow for landing in poor visibility at more airports.[[6]](#references) 
