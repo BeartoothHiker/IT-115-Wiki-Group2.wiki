@@ -3,6 +3,7 @@ Author: Donnovin Rogers
 #### *What exactly **IS** Augmented Reality (AR)?*
 ***
 ![Augmented Reality (AR) with a smartdevice](https://mobidev.biz/wp-content/uploads/2020/01/augmented-reality-future-trends-1200x550.png)
+> Example of filters and layering of AR environments from a smartdevice, courtesy of [MobiDev](https://mobidev.biz/blog/augmented-reality-future-trends-2018-2020) 
 ***Augmented reality*** (AR) is a broad term used to describe developing technology that allows interactive experiences in a real-world environment, where objects in the real world are enhanced through some form of information overlay, such as a visualization or screen. As AR-ready smartphones and devices become even more accessible to consumers, more applications of AR technology is expected in this fast-growing industry.
 
 AR can also be largely defined as a system that incorporates three basic features: a combination of real and virtual worlds, real-time interaction, and accurate 3D registration of virtual and real objects. [[1]](#references)
