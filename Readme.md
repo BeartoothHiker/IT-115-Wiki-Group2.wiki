@@ -33,10 +33,10 @@ Cheers!
 - [x] Update TOC entries on Home Page to point to Content
 - [x] Verify/fix any references/citiations each home page
 - [x] Verify each topic page has name or email for creater/owner
-- [ ] Verify each topic page has link back to Home/TOC page
-- [ ] Deterime proper "License" agreement info in ReadMe.md
-- [ ] Edit topic pages
-- [ ] Edit ReadMe
+- [x] Verify each topic page has link back to Home/TOC page
+- [ ] Determine proper License agreement info in ReadMe.md
+- [x] Edit topic pages
+- [x] Edit ReadMe
 
 #### Issues List
 - [ ] New Issue
